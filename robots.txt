@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://nyamaltuor.github.io/sitemap.xml
